@@ -1,1 +1,0 @@
-All documentation must be written in Markdown.
