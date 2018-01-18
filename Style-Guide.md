@@ -36,6 +36,8 @@ Links should be relative to the root or the present folder
 ## Images
 In general, documentation images should be stored in the doc_files directory. Images for plugin documentation go in the Plugins directory within the doc_files directory.
 
+In general, images should be placed *below* the text they illustrate.
+
 Name images something which relates to the purpose of the image. `exhibitpageex` is more useful than `zxcn2983` or `screenshot4`. 
 
 When adding images to Omeka documentation, be sure to make use of the area between the brackets ( `![this part](img link)`) to provide a useful [image description](https://soap.stanford.edu/tips-and-tools/tips/image-descriptions).
